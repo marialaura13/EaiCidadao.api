@@ -1,0 +1,7 @@
+node_modules
+tmp/*
+!tmp/.gitkeep
+
+.env
+
+eaicidadao-3580b-firebase-adminsdk-2drxf-bc9051d322.json
